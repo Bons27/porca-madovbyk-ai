@@ -335,18 +335,18 @@
         "clubs": [
           "Genoa"
         ],
-        "confidence": 0.49919,
-        "current_season_confidence": 0.73913,
-        "current_season_fia": -0.11425,
-        "current_season_games": 34,
-        "current_season_raw_delta": -0.15458,
-        "effective_games": 29.9,
-        "fia": -0.07788,
+        "confidence": 0.56461,
+        "current_season_confidence": 0.78182,
+        "current_season_fia": -0.18452,
+        "current_season_games": 43,
+        "current_season_raw_delta": -0.23601,
+        "effective_games": 38.9,
+        "fia": -0.13872,
         "intervals": 10,
         "last_round": 16,
         "last_season": "2026-27",
-        "raw_delta": -0.15602,
-        "sample_games": 34,
+        "raw_delta": -0.24569,
+        "sample_games": 43,
         "seasons": [
           "2026-27"
         ]
@@ -1319,18 +1319,18 @@
         "clubs": [
           "Napoli"
         ],
-        "confidence": 0.61964,
-        "current_season_confidence": 0.8209,
-        "current_season_fia": -0.13947,
-        "current_season_games": 55,
-        "current_season_raw_delta": -0.1699,
-        "effective_games": 48.87,
-        "fia": -0.11053,
-        "intervals": 11,
-        "last_round": 16,
+        "confidence": 0.6046,
+        "current_season_confidence": 0.8125,
+        "current_season_fia": -0.12475,
+        "current_season_games": 52,
+        "current_season_raw_delta": -0.15354,
+        "effective_games": 45.87,
+        "fia": -0.09696,
+        "intervals": 10,
+        "last_round": 15,
         "last_season": "2026-27",
-        "raw_delta": -0.17837,
-        "sample_games": 55,
+        "raw_delta": -0.16037,
+        "sample_games": 52,
         "seasons": [
           "2026-27"
         ]
@@ -1726,5 +1726,5 @@
     }
   },
   "season": "2026-27",
-  "updated_at": "2026-12-21T16:50:02.681495+00:00"
+  "updated_at": "2026-12-31T15:15:16.119527+00:00"
 }
